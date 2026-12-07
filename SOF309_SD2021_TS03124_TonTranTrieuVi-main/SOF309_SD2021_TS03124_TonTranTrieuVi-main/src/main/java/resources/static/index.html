@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cơn Lốc Đường Biên | Football Store</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Barlow+Condensed:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="topline">
+      MIỄN PHÍ VẬN CHUYỂN CHO ĐƠN TỪ 1.000.000Đ <span>•</span> ĐỔI SIZE TRONG 7 NGÀY
+    </div>
+    <header class="header">
+      <a class="brand" href="#home"
+        ><span class="brand-mark">CL</span><span>CƠN LỐC<br /><small>ĐƯỜNG BIÊN</small></span></a
+      >
+      <nav class="nav">
+        <a href="#home">Trang chủ</a><a href="#products">Giày bóng đá</a
+        ><a href="#about">Về chúng tôi</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="accountBtn" aria-label="Tài khoản">♙</button
+        ><button class="icon-btn cart-trigger" id="cartBtn" aria-label="Giỏ hàng">
+          ♧ <span class="cart-count" id="cartCount">0</span></button
+        ><button class="menu-btn" id="menuBtn">☰</button>
+      </div>
+    </header>
+    <main id="home">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">READY FOR THE NEXT MATCH</p>
+          <h1>BỨT PHÁ<br /><em>TỐC ĐỘ.</em></h1>
+          <p class="hero-text">
+            Tìm đôi giày tạo nên khác biệt.<br />Chọn đúng chất sân — chơi đúng chất mình.
+          </p>
+          <a class="primary-btn" href="#products">KHÁM PHÁ BỘ SƯU TẬP <span>↗</span></a>
+          <div class="hero-note">01 / FOOTBALL COLLECTION</div>
+        </div>
+        <div class="hero-art">
+          <div class="hero-orbit"></div>
+          <div class="hero-badge">PLAY<br /><b>FAST</b></div>
+          <img
+            src="https://images.unsplash.com/photo-1511882150382-421056c89033?auto=format&fit=crop&w=1200&q=85"
+            alt="Sân bóng đá"
+          />
+          <div class="hero-caption">SPEED IS<br />YOUR EDGE.</div>
+        </div>
+      </section>
+      <section class="benefits">
+        <div><span>✦</span><b>HÀNG CHÍNH HÃNG</b><small>Chọn lọc chất lượng</small></div>
+        <div><span>↗</span><b>GIAO HÀNG TOÀN QUỐC</b><small>Đóng gói cẩn thận</small></div>
+        <div><span>↺</span><b>HỖ TRỢ ĐỔI SIZE</b><small>Trong 7 ngày</small></div>
+      </section>
+      <section class="shop-section" id="products">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">PICK YOUR GAME</p>
+            <h2>CHỌN GIÀY. <em>CHỌN CHẤT.</em></h2>
+          </div>
+          <p class="section-desc">Những lựa chọn dành cho<br />mỗi vị trí và phong cách chơi.</p>
+        </div>
+        <div class="toolbar">
+          <div class="filters" id="filters">
+            <button class="filter active" data-filter="all">Tất cả</button
+            ><button class="filter" data-filter="tf">Sân cỏ nhân tạo</button
+            ><button class="filter" data-filter="ic">Futsal / Indoor</button
+            ><button class="filter" data-filter="accessory">Phụ kiện</button>
+          </div>
+          <div class="search-wrap">
+            <input
+              id="searchInput"
+              type="search"
+              placeholder="Tìm sản phẩm..."
+              aria-label="Tìm sản phẩm"
+            /><span>⌕</span>
+          </div>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+        <div class="empty-state hidden" id="emptyState">
+          Không tìm thấy sản phẩm phù hợp. Thử từ khóa khác nhé.
+        </div>
+      </section>
+      <section class="statement" id="about">
+        <p class="eyebrow">YOUR GAME. YOUR RULES.</p>
+        <h2>KHÔNG CHỈ LÀ<br /><span>MỘT ĐÔI GIÀY.</span></h2>
+        <p>
+          Đó là sự tự tin trước mỗi pha bóng, là cảm giác sẵn sàng khi tiếng còi vang lên. Chọn đôi
+          giày phù hợp — và tận hưởng trận đấu theo cách của bạn.
+        </p>
+      </section>
+    </main>
+    <footer>
+      <a class="brand footer-brand" href="#home"
+        ><span class="brand-mark">CL</span><span>CƠN LỐC<br /><small>ĐƯỜNG BIÊN</small></span></a
+      >
+      <p>© 2026 Cơn Lốc Đường Biên — Demo website học tập SOF309</p>
+      <div>FACEBOOK　 INSTAGRAM　 ZALO</div>
+    </footer>
+    <div class="overlay hidden" id="overlay"></div>
+    <aside class="cart-drawer" id="cartDrawer">
+      <div class="drawer-head">
+        <h3>GIỎ HÀNG</h3>
+        <button class="close-btn" id="closeCart">×</button>
+      </div>
+      <div id="cartItems" class="cart-items"></div>
+      <div class="cart-footer">
+        <div class="subtotal"><span>Tạm tính</span><b id="cartTotal">0đ</b></div>
+        <p class="small-muted">Phí vận chuyển sẽ được tính tại bước thanh toán.</p>
+        <button class="primary-btn full" id="checkoutBtn">TIẾN HÀNH ĐẶT HÀNG ↗</button>
+      </div>
+    </aside>
+    <div class="modal hidden" id="modal">
+      <button class="close-btn modal-close" id="closeModal">×</button>
+      <div id="modalContent"></div>
+    </div>
+    <div class="toast" id="toast"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
